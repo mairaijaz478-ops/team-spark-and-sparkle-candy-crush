@@ -1,22 +1,27 @@
-CANDY CRUSH STARTER PROJECT (SFML 3.0.2)
+ Candy Crush - Team Spark and Sparkle
 
-This is a Visual Studio starter scaffold. The game-logic function bodies are intentionally left as TODOs for your team to implement.
+Programming Fundamentals Semester Project (Fall 2026)
 
-FILES
-- CandyCrush_Starter.sln: open this solution in Visual Studio 2022 or 2026
-- src/main.cpp: SFML window and game-function skeletons
-- level.txt: sample level in the format from the project brief
-- savegame.txt: empty file for your save feature
+A simple Candy Crush game made using C++ and SFML 3.0.2. The aim of the game is to match three or more candies of the same colour and reach the target score before running out of moves.
+Team Members
 
-SET UP SFML
-1. Install the 64-bit SFML 3.0.2 package that matches your Visual Studio compiler.
-2. Extract it to C:\SFML-3.0.2, or edit SFML_DIR in the project properties to point to your SFML folder.
-3. Open CandyCrush_Starter.sln.
-4. Select x64 and Debug or Release, then build.
-5. If Windows reports missing SFML DLL files when you run, copy the matching SFML DLL files from SFML's bin folder beside the built .exe.
+- Umama - 26l0539
+- Maira - 26l0529
 
-STARTING YOUR WORK
-- Search for TODO in src/main.cpp and split the functions between your team members.
-- The stub functions do not implement gameplay. The starter currently only opens a window with a blank background.
-- Keep level.txt and savegame.txt in the program's working directory when running from Visual Studio.
-- The project brief says to submit without x64, Debug, and .vs build folders.
+Controls
+
+- Mouse click: Select and swap candies.
+- Up and Down arrow keys: Navigate the main menu.
+- Enter: Select a menu option or return to the menu after the game ends.
+- Escape: Save the game and return to the main menu.
+ How to Run
+
+1. Clone or download the repository.
+2. Open the solution file in Visual Studio.
+3. Make sure SFML 3.0.2 is installed and configured.
+4. Make sure the required text and font files are in the working directory.
+5. Build and run the project using Ctrl + F5.
+6. Select New Game to start playing.
+ Game Screenshot
+
+![Candy Crush]
