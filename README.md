@@ -22,6 +22,8 @@ Controls
 4. Make sure the required text and font files are in the working directory.
 5. Build and run the project using Ctrl + F5.
 6. Select New Game to start playing.
- Game Screenshot
 
-![Candy Crush]
+## Game Screenshot
+
+![Candy Crush Gameplay](image1.jpeg)
+
